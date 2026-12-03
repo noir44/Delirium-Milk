@@ -1,5 +1,7 @@
 # Delirium Milk
 
+> **Moved into Delirium Fix (`DelFix`) on 2026-12-03.** This mod is no longer developed; do not enable both. Settings keep their `DelMilk.*` names there.
+
 Build 42 mod for the Delirium server. No dependencies, server-side logic only.
 
 In vanilla B42 milk piles up for years: a cow milked at least every 21 days never dries off, every milking grows her udder to 130% of its maximum (about 40 L a day from a Holstein), a cow left unmilked after that loses health, and fluids never age. This mod changes all of that:
